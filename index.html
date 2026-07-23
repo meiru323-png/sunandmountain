@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>今日抽牌</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="app">
+
+    <section class="intro">
+      <p class="eyebrow">DAILY CARD</p>
+
+      <h1>抽一張屬於你的牌</h1>
+
+      <p class="instruction">
+        深呼吸，想著此刻最在意的事情，然後點擊牌卡。
+      </p>
+    </section>
+
+    <section class="card-area">
+
+      <button
+        id="card"
+        class="card"
+        type="button"
+        aria-label="抽一張牌"
+      >
+
+        <div class="card-inner">
+
+          <!-- 牌卡背面 -->
+          <div class="card-face card-back">
+            <div class="back-symbol">✦</div>
+            <p>點擊抽牌</p>
+          </div>
+
+          <!-- 牌卡正面 -->
+          <div class="card-face card-front">
+
+            <img
+              id="cardImage"
+              src=""
+              alt="抽出的牌卡圖片"
+            >
+
+            <div class="card-content">
+
+              <p
+                id="cardNumber"
+                class="card-number"
+              ></p>
+
+              <h2 id="cardTitle"></h2>
+
+              <p id="cardSentence"></p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </button>
+
+    </section>
+
+    <section class="actions">
+
+      <button
+        id="drawButton"
+        class="primary-button"
+        type="button"
+      >
+        抽一張牌
+      </button>
+
+      <button
+        id="resetButton"
+        class="secondary-button"
+        type="button"
+        hidden
+      >
+        再抽一次
+      </button>
+
+    </section>
+
+  </main>
+
+  <!-- 一定要先載入90張牌卡資料 -->
+  <script src="cards.js"></script>
+
+  <!-- 再載入抽牌功能 -->
+  <script src="script.js"></script>
+
+</body>
+</html>
